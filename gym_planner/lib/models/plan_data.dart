@@ -52,3 +52,33 @@ Map<String, List<String>> muscleGroups = {
   'Legs A': legsMuscles,
   'Legs B': legsMuscles,
 };
+
+
+Map<String, String> muscleDescriptions = {
+  'Chest': 'Pushes the arms forward and across the body.',
+  'Back': 'Pulls the arms down and back, and supports your posture.',
+  'Shoulders': 'Lifts the arms up and out to the side.',
+  'Biceps': 'Bends the elbow.',
+  'Triceps': 'Straightens the elbow.',
+  'Quadriceps': 'Straightens the knee.',
+  'Hamstrings': 'Bends the knee and extends the hip.',
+  'Glutes': 'Extends the hip and powers standing up and climbing.',
+  'Calves': 'Points the foot and pushes you off the ground.',
+  'Abs': 'Braces and bends the trunk, and protects the lower back.',
+  'Forearms': 'Controls the grip and the wrist.',
+};
+
+
+Map<String, String> exampleExercises = {
+  'Chest': 'Dumbbell bench press',
+  'Back': 'Lat pulldown',
+  'Shoulders': 'Overhead dumbbell press',
+  'Biceps': 'Dumbbell curl',
+  'Triceps': 'Cable pushdown',
+  'Quadriceps': 'Goblet squat',
+  'Hamstrings': 'Romanian deadlift',
+  'Glutes': 'Hip thrust',
+  'Calves': 'Standing calf raise',
+  'Abs': 'Plank',
+  'Forearms': "Farmer's carry",
+};

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../models/plan_data.dart';
+import 'extras_page.dart';
 
 class GoalPage extends StatefulWidget {
   const GoalPage({super.key, required this.days});
@@ -40,6 +41,13 @@ class _GoalPageState extends State<GoalPage> {
           }).toList(),
             ),
           ),
+          const SizedBox(height: 24.0),
+          ElevatedButton(child: Text('Next'), onPressed: () {
+            Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => ExtrasPage(days: widget.days, goal: _goal)),
+            );
+          })
         ],
       ),
     );

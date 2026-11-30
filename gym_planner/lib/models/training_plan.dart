@@ -33,6 +33,8 @@ class TrainingPlan {
     return repsByGoal[_goal]!;
   }
 
+  Set<String> get extras => _extras;
+
   List<Session> sessions() {
     List<String> titles = sessionTitles[_days]!;
     List<String> days = weekdays[_days]!;
