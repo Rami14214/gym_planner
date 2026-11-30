@@ -1,7 +1,7 @@
 Map<String, String> repsByGoal = {
-  'Build muscle': '3-4 sets of 8-12 reps',
-  'Get stronger': '4-5 sets of 4-6 reps',
-  'Stay fit': '3-4 sets of 12-15 reps',
+  'Build Muscle': '3-4 sets of 8-12 reps',
+  'Get Stronger': '4-5 sets of 4-6 reps',
+  'Stay Fit': '3-4 sets of 12-15 reps',
 };
 
 Map<int, String> splitNames = {
